@@ -14,3 +14,9 @@ all_ops
 graphify-out/
 .vscode/
 .tools/
+
+# Superseded originals and handouts kept locally only
+Assignment */
+problem-statements/
+*.zip
+*.iypnb

@@ -1,4 +1,4 @@
-# Assignment 8 - Python
+# Python text-processing exercises
 import random
 import math
 # Problem 1
