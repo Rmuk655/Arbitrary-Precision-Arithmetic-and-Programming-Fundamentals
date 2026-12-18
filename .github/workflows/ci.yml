@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build C multi-binary project
         run: make
-        working-directory: c-linking-and-build-systems
+        working-directory: programming-fundamentals/c-linking-and-build-systems
       - name: Build BigInt calculator
         run: ant jar
         working-directory: bigint-calculator
