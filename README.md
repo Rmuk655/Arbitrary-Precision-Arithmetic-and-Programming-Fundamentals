@@ -14,7 +14,7 @@ Highlights:
 - Decimal calculations with 30 digits after the decimal point.
 - Division-by-zero handling.
 - Command-line interface, runnable JAR and Python wrapper.
-- Ant build configuration, Maven descriptor, tests and a [project report](bigint-calculator/report.pdf).
+- Ant build configuration, Maven descriptor and tests.
 
 See the [calculator README](bigint-calculator/README.md) for build instructions, usage and implementation details.
 

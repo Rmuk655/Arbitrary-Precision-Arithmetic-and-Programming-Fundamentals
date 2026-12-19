@@ -143,37 +143,26 @@ The resulting BigDecimal represents the number 1.23405678:
     public String toString() {
         // Converting the BigInteger value of the BigDecimal to a string.
         String raw = intVal.toString();
-        //System.out.println("raw: " + raw);
         // Check if the number is negative, and if it is, we need to remove the minus sign for now.
         boolean isNegative = raw.startsWith("-");
         if (isNegative) raw = raw.substring(1);
-        // System.out.println("raw: " + raw);
         // If the scale is greater than the length of the raw value, we need to add leading zeros to the raw value.
         while (raw.length() <= scale) raw = "0" + raw;
-        //System.out.println("raw: " + raw);
         // Store the result in a string.
         String result;
         // If the scale is 0, we do not need to add a decimal point.
         if (scale == 0) {
             result = raw;
-            //System.out.println("raw: " + raw);
         } 
         // If the scale is greater than 0, we need to add a decimal point and split the raw value into two parts - 
         // integer and decimal. We concatenate them with a decimal point in between.
         else {
             String intPart = raw.substring(0, raw.length() - scale);
-            //System.out.println("intPart " + intPart);
             String deciPart = raw.substring(raw.length() - scale);
-            //System.out.println("deciPart: " + deciPart);
             result = intPart + "." + deciPart;
         }
-        //System.out.println("result: " + result);
         // If the number is negative, we need to add the minus sign to it.
         if (isNegative) result = "-" + result;
-        //System.out.println("result: " + result);
-        // Clean trailing decimal zeros, but do not erase "0" entirely (Code is commented out for now - failed a few test cases)
-        //result = result.replaceAll("\\.?0+$", "");
-        //System.out.println("result: " + result);
         // If the result is empty or contains only a minus sign, we set it to "0". We then return the result.
         if (result.equals("") || result.equals("-")) result = "0";
         return result;

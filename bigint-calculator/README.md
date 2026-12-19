@@ -1,6 +1,6 @@
 # Arbitrary-Precision Calculator
 
-An arbitrary-precision integer and decimal arithmetic library in Java, with its own `BigInteger` and `BigDecimal` classes written from scratch (no `java.math`), and a command-line front end. Built for the Software Development Fundamentals course at IIT Hyderabad; the project report is in `SDF_Java_Project_Report.pdf`.
+An arbitrary-precision integer and decimal arithmetic library in Java, with its own `BigInteger` and `BigDecimal` classes written from scratch (no `java.math`), and a command-line front end.
 
 ## Features
 

@@ -25,8 +25,6 @@ public class AFloat {
     // Default constructor which initializes the value of value with 0 (of type BigDecimal)
     public AFloat() {
         this.value = BigDecimal.ZERO;
-        // Set scale for precision if needed, e.g.:
-        // this.value = this.value.setScale(precision, RoundingMode.HALF_UP);
     }
     //Constructor used to initialize the value of an object of this class with the number inputted as a string while 
     //defining an object of the class.
@@ -59,8 +57,6 @@ public class AFloat {
     //and returns it.
     @Override
     public String toString(){
-        //We strip the unncessary trailing zeros.
-        //value = value.stripTrailingZeros();
         return value.toString();
     }
     //Definition of addition of 2 AFloats using the addition of 2 BigDecimals definition already pre-defined in the BigDecimal class.
@@ -92,7 +88,6 @@ public class AFloat {
             return new AFloat("0");
         } else {
             BigDecimal result = this.value.divide(other.value);
-            //result = result.setScale(precision, RoundingMode.DOWN);
             return new AFloat(result.toString());
         }
     }
